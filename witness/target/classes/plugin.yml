@@ -1,0 +1,34 @@
+name: Witness
+version: 1.0.0
+main: fr.jachou.witness.WitnessPlugin
+api-version: '1.19'
+author: Jachou
+description: Social crime detection, witnesses and criminal records for CivCraft Suite.
+softdepend:
+  - ReanimateMC
+  - BountyBoard
+  - Reputation
+  - Tribunal
+commands:
+  witness:
+    description: Main Witness command.
+    usage: /<command>
+permissions:
+  witness.use:
+    default: true
+    description: Use basic Witness commands.
+  witness.judge:
+    default: op
+    description: See complete records, reports and witnesses.
+  witness.alert:
+    default: false
+    description: Receive extended crime alerts.
+  witness.immune:
+    default: false
+    description: Never count as a witness.
+  witness.notarget:
+    default: false
+    description: Acts from this player never create crimes.
+  witness.admin:
+    default: op
+    description: Access all Witness administration commands.

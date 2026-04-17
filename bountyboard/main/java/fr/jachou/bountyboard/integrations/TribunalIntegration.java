@@ -1,0 +1,15 @@
+package fr.jachou.bountyboard.integrations;
+
+import org.bukkit.plugin.Plugin;
+
+public class TribunalIntegration {
+    private final Plugin plugin;
+
+    public TribunalIntegration(Plugin plugin) {
+        this.plugin = plugin;
+    }
+
+    public boolean isAvailable() {
+        return plugin != null && plugin.isEnabled();
+    }
+}

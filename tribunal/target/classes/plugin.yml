@@ -1,0 +1,38 @@
+name: Tribunal
+version: 1.0.0
+main: fr.jachou.tribunal.TribunalPlugin
+api-version: '1.19'
+author: Jachou
+description: Player-run trials, verdicts and sentences for CivCraft Suite.
+softdepend:
+  - Witness
+  - BountyBoard
+  - Reputation
+  - ReanimateMC
+  - Epitaph
+commands:
+  tribunal:
+    description: Main Tribunal command.
+    usage: /<command>
+permissions:
+  tribunal.use:
+    default: true
+    description: File dossiers, consult trials and appeal.
+  tribunal.vote:
+    default: true
+    description: Vote in judge elections.
+  tribunal.jury:
+    default: true
+    description: Can be selected as juror.
+  tribunal.jury.exempt:
+    default: false
+    description: Exempt from jury selection.
+  tribunal.judge:
+    default: false
+    description: Direct trials and render verdicts.
+  tribunal.judge.override:
+    default: op
+    description: Override jury verdicts.
+  tribunal.admin:
+    default: op
+    description: Access all Tribunal administration commands.

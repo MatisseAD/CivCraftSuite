@@ -1,0 +1,33 @@
+name: Reputation
+version: ${project.version}
+main: fr.jachou.reputation.ReputationPlugin
+api-version: '1.19'
+author: Jachou
+description: Public social reputation scores, tiers and consequences for CivCraft Suite.
+softdepend:
+  - Witness
+  - BountyBoard
+  - ReanimateMC
+  - Tribunal
+commands:
+  rep:
+    description: Main Reputation command.
+    aliases:
+      - reputation
+    usage: /<command>
+permissions:
+  reputation.use:
+    default: true
+    description: View reputation and leaderboards.
+  reputation.immune:
+    default: false
+    description: Never receive reputation penalties.
+  reputation.bypass.zone:
+    default: false
+    description: Ignore reputation protected zones.
+  reputation.sign.place:
+    default: op
+    description: Place physical reputation signs.
+  reputation.admin:
+    default: op
+    description: Access all Reputation administration commands.

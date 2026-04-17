@@ -1,0 +1,26 @@
+bountyboard:
+  max_bounties_per_player: 3
+  min_reward_items: 1
+  expiration_days: 7
+  announce_on_claim: true
+  allow_self_bounty: false
+  token_item: PAPER
+  particles_enabled: true
+  particles_radius: 5
+  show_player_head: true
+
+integration:
+  reanimatemc:
+    enabled: true
+    arrest_token_item: EMERALD
+  witness:
+    enabled: false
+    auto_bounty_on_murder: false
+    auto_bounty_reward_item: GOLD_INGOT
+    auto_bounty_reward_amount: 3
+  reputation:
+    enabled: false
+    bad_rep_discount: true
+  tribunal:
+    enabled: false
+    arrest_triggers_trial: true

@@ -1,0 +1,41 @@
+tiers:
+  venere:
+    min_score: 80
+    display_name: "Venere"
+    prefix: "&6[Venere *****]"
+    nametag_color: GOLD
+    effects:
+      particles: GOLD_SPARKLE
+      sound: BLOCK_BELL_USE
+  respecte:
+    min_score: 40
+    display_name: "Respecte"
+    prefix: "&a[Respecte ****]"
+    nametag_color: GREEN
+  neutre_positif:
+    min_score: 10
+    display_name: "Neutre+"
+    prefix: "&7[Neutre ***]"
+    hide_if_neutral: true
+  neutre:
+    min_score: -9
+    display_name: "Neutre"
+    prefix: "&7[Neutre **]"
+    hide_if_neutral: true
+  suspect:
+    min_score: -39
+    display_name: "Suspect"
+    prefix: "&e[Suspect *]"
+    nametag_color: YELLOW
+  malfaiteur:
+    min_score: -79
+    display_name: "Malfaiteur"
+    prefix: "&c[Malfaiteur]"
+    nametag_color: RED
+  infame:
+    min_score: -100
+    display_name: "Infame"
+    prefix: "&4[Infame]"
+    nametag_color: DARK_RED
+    auto_bounty: true
+    announce_on_join: true

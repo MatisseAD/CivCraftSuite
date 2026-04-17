@@ -1,0 +1,68 @@
+prefix: '&8[&6Tribunal&8]&r '
+no-permission: '&cVous n''avez pas la permission.'
+player-only: '&cCette commande est reservee aux joueurs.'
+unknown-command: '&cCommande inconnue. Utilisez &e/tribunal&c.'
+reload: '&aConfiguration et messages recharges.'
+disabled-no-witness: '&cWitness est requis pour ouvrir des dossiers Tribunal.'
+help:
+  - '&6Tribunal'
+  - '&e/tribunal file <accuse> &7- Ouvre un dossier avec les livres Witness en main/inventaire.'
+  - '&e/tribunal status <id> &7- Consulte un dossier ou proces.'
+  - '&e/tribunal candidate &7- Se porter candidat Juge.'
+  - '&e/tribunal vote <joueur> &7- Voter pour un candidat.'
+  - '&e/tribunal election start &7- Ouvrir une election.'
+  - '&e/tribunal start <id> &7- Demarrer un proces.'
+  - '&e/tribunal cite <rapport> &7- Citer une preuve.'
+  - '&e/tribunal plead <accusation|defense> &7- Changer la phase de plaidoirie.'
+  - '&e/tribunal jury <coupable|innocent> &7- Voter comme jure.'
+  - '&e/tribunal verdict <id> [COUPABLE|INNOCENT] &7- Prononcer le verdict.'
+  - '&e/tribunal sentence <id> <type> [valeur] &7- Appliquer une sentence.'
+  - '&e/tribunal pardon <joueur> &7- Gracier un condamne.'
+  - '&e/tribunal appeal <id> &7- Faire appel.'
+  - '&e/tribunal setroom &7- Enregistrer la salle courante.'
+file:
+  usage: '&cUtilisation: /tribunal file <accuse>. Gardez vos livres Witness dans l''inventaire.'
+  missing-evidence: '&cAucun rapport Witness valide trouve dans votre inventaire.'
+  created: '&aDossier &f{id}&a ouvert contre &f{accused}&a. Convocation envoyee.'
+status:
+  missing: '&cDossier ou proces introuvable.'
+  line: '&6{id}&7: accuse &f{accused}&7, plaignant &f{plaintiff}&7, statut &f{status}&7, preuves &f{evidence}&7.'
+trial:
+  started: '&aProces &f{id}&a demarre. Juge: &f{judge}&a. Jures: &f{jury}&a.'
+  no-pending: '&cCe dossier ne peut pas etre demarre.'
+  not-judge: '&cVous devez etre juge en exercice.'
+  no-active: '&cAucun proces actif ne correspond.'
+  phase: '&ePhase du proces &f{id}&e: &f{phase}&e.'
+  cite: '&eRapport &f#{report}&e cite officiellement.'
+  chat-accusation: '&e[ACCUSATION] {player}: &f{message}'
+  chat-defense: '&b[DEFENSE] {player}: &f{message}'
+jury:
+  selected: '&eVous etes jure dans le proces &f{id}&e. Votez avec &f/tribunal jury coupable&e ou &finnocent&e.'
+  vote: '&aVotre vote a ete enregistre.'
+  not-juror: '&cVous n''etes pas jure dans ce proces.'
+verdict:
+  rendered: '&6Verdict du proces &f{id}&6: &f{verdict}&6.'
+  override-needed: '&cLe verdict automatique est &f{verdict}&c. Utilisez la permission override pour changer.'
+sentence:
+  applied: '&aSentence appliquee: &f{type}&a (&f{value}&a).'
+  unavailable: '&cCette sentence n''est pas disponible.'
+  prison: '&cVous etes emprisonne pour &f{minutes}&c minute(s).'
+  fine: '&cAmende appliquee: &f{items}&c item(s).'
+  community: '&eTravaux d''interet general: &f{value}&e.'
+pardon:
+  success: '&aGrace accordee a &f{player}&a.'
+  missing: '&cAucune sentence active a gracier pour ce joueur.'
+appeal:
+  filed: '&aAppel depose pour le proces &f{id}&a.'
+  denied: '&cAppel impossible pour ce proces.'
+election:
+  started: '&aElection des juges ouverte pour &f{hours}&a heure(s).'
+  candidate: '&aVous etes candidat au poste de Juge.'
+  vote: '&aVote enregistre pour &f{candidate}&a.'
+  closed: '&aElection terminee. Juges: &f{judges}&a.'
+  dismissed: '&aJuge &f{judge}&a destitue.'
+room:
+  set: '&aSalle du Tribunal enregistree: &f{name}&a.'
+debug:
+  header: '&eDiagnostics envoyes dans la console.'
+  line: '&7Proces: &f{trials}&7, actifs: &f{active}&7, juges: &f{judges}&7, salles: &f{rooms}&7.'

@@ -1,0 +1,47 @@
+reputation:
+  starting_score: 0
+  min_score: -100
+  max_score: 100
+  nametag_enabled: true
+  hide_neutral_tag: true
+  history_display_count: 5
+  natural_decay:
+    enabled: false
+    negative_recovery_per_day: 1
+    positive_decay_per_day: 0.5
+    positive_decay_threshold: 80
+    check_interval_minutes: 60
+  leaderboard_cache_seconds: 300
+  zone_knockback_strength: 1.1
+  sign_update_seconds: 60
+
+sources:
+  witness:
+    player_murder: -10
+    ko_assault: -5
+    chest_theft: -3
+    block_grief: -3
+    arson: -8
+    assault: -1
+    prescribed_crime: 2
+  bountyboard:
+    claimed_as_hunter: 3
+    bounty_claimed_on_target: -5
+
+integration:
+  witness:
+    enabled: true
+    penalty_multiplier: 1.0
+  bountyboard:
+    enabled: true
+    discount_from_tier: SUSPECT
+    auto_bounty_infame: true
+  reanimatemc:
+    enabled: true
+    ko_penalty: 5
+    execution_penalty: 15
+    bravery_bonus: 5
+  tribunal:
+    enabled: false
+    conviction_penalty: 20
+    acquittal_bonus: 10

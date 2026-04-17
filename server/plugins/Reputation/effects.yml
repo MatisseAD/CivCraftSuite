@@ -1,0 +1,21 @@
+effects:
+  enabled: true
+  tier_change:
+    sound_enabled: true
+    particles_enabled: true
+  zones:
+    deny_sound: BLOCK_ANVIL_LAND
+    deny_particles: true
+  tiers:
+    venere:
+      particle: VILLAGER_HAPPY
+      sound: BLOCK_BELL_USE
+    respecte:
+      particle: VILLAGER_HAPPY
+    suspect:
+      particle: FLAME
+    malfaiteur:
+      particle: SMOKE_NORMAL
+    infame:
+      particle: SMOKE_LARGE
+      sound: ENTITY_WITHER_AMBIENT

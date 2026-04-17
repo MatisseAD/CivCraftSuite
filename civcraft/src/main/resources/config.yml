@@ -1,0 +1,36 @@
+suite:
+  refresh_interval_seconds: 30
+  show_optional_warnings: true
+
+modules:
+  BountyBoard:
+    required: true
+    command: bountyboard
+    admin_permission: bountyboard.admin
+  Witness:
+    required: true
+    command: witness
+    admin_permission: witness.admin
+  Reputation:
+    required: true
+    command: rep
+    admin_permission: reputation.admin
+  Tribunal:
+    required: true
+    command: tribunal
+    admin_permission: tribunal.admin
+  Epitaph:
+    required: true
+    command: epitaph
+    admin_permission: epitaph.admin
+  ReanimateMC:
+    required: false
+    command: reanimate
+    admin_permission: reanimatemc.admin
+
+reload_order:
+  - Witness
+  - BountyBoard
+  - Reputation
+  - Tribunal
+  - Epitaph

@@ -1,0 +1,38 @@
+name: Epitaph
+version: ${project.version}
+main: fr.jachou.epitaph.EpitaphPlugin
+api-version: '1.19'
+author: Jachou
+description: Physical graves, memories and death records for CivCraft Suite.
+softdepend:
+  - ReanimateMC
+  - BountyBoard
+  - Witness
+  - Reputation
+  - Tribunal
+commands:
+  epitaph:
+    description: Main Epitaph command.
+    aliases:
+      - grave
+      - graves
+    usage: /<command>
+permissions:
+  epitaph.use:
+    default: true
+    description: Use public grave commands.
+  epitaph.retrieve:
+    default: true
+    description: Retrieve items from your own grave.
+  epitaph.open.others:
+    default: op
+    description: Open and retrieve other players' grave chests.
+  epitaph.immune:
+    default: false
+    description: Prevent automatic grave creation on death.
+  epitaph.lastwords.bypass:
+    default: false
+    description: Prevent chat messages from becoming last words.
+  epitaph.admin:
+    default: op
+    description: Access Epitaph administration commands.

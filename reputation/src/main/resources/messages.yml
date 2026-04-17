@@ -1,0 +1,54 @@
+prefix: '&8[&dReputation&8]&r '
+no-permission: '&cVous n''avez pas la permission.'
+player-only: '&cCette commande est reservee aux joueurs.'
+unknown-command: '&cCommande inconnue. Utilisez &e/rep&c.'
+reload: '&aConfiguration, paliers, effets et messages recharges.'
+help:
+  - '&dReputation'
+  - '&e/rep <joueur> &7- Affiche la fiche de reputation.'
+  - '&e/rep top &7- Affiche les meilleurs et pires scores.'
+  - '&e/rep history <joueur> &7- Affiche l''historique.'
+  - '&e/rep give <joueur> <points> [raison] &7- Modifie le score.'
+  - '&e/rep set <joueur> <score> [raison] &7- Definit le score.'
+  - '&e/rep reset <joueur> &7- Remet le score a zero.'
+  - '&e/rep sign <joueur> &7- Donne un panneau de reputation.'
+  - '&e/rep zone set <seuil> &7- Restreint le chunk courant.'
+  - '&e/rep zone remove &7- Supprime la restriction du chunk.'
+  - '&e/rep reload &7- Recharge le plugin.'
+view:
+  header: '&dFiche de reputation : &f{player}'
+  score: '&7Score actuel : &f{score} &7[&f{tier}&7]'
+  history-title: '&7Historique recent :'
+  history-line: '&e{delta}&7 {reason} &8({date})'
+top:
+  header: '&dClassement Reputation'
+  best: '&aMeilleures reputations'
+  worst: '&cPires reputations'
+  line: '&e#{rank} &f{player}&7: &f{score}&7 [&f{tier}&7]'
+history:
+  empty: '&7Aucun historique pour &f{player}&7.'
+  line: '&e{delta}&7 {reason} &8({source}, {date})'
+admin:
+  usage: '&cUtilisation incorrecte.'
+  changed: '&aScore de &f{player}&a modifie: &f{old}&a -> &f{new}&a.'
+  reset: '&aReputation de &f{player}&a reinitialisee.'
+  missing: '&cJoueur introuvable.'
+zone:
+  set: '&aZone courante restreinte au score minimal &f{score}&a.'
+  removed: '&aRestriction de reputation supprimee pour la zone courante.'
+  missing: '&cAucune restriction dans la zone courante.'
+  denied: '&cVotre reputation est trop faible pour entrer ici. Requis: &f{required}&c, actuel: &f{score}&c.'
+sign:
+  item-name: '&dPanneau de Reputation'
+  item-lore:
+    - '&7Cible: &f{target}'
+    - '&8Placez ce panneau dans le monde.'
+  given: '&aPanneau de reputation donne pour &f{target}&a.'
+  placed: '&aPanneau de reputation place pour &f{target}&a.'
+  invalid: '&cPanneau de reputation invalide.'
+tier:
+  changed: '&dVotre reputation est maintenant &f{tier}&d.'
+  infame-join: '&c{player} est connu comme Infame. Sa reputation le precede.'
+debug:
+  header: '&eDiagnostics envoyes dans la console.'
+  line: '&7Joueurs: &f{players}&7, zones: &f{zones}&7, tiers: &f{tiers}&7.'

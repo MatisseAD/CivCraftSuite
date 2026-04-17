@@ -1,0 +1,27 @@
+crime-types:
+  player_murder:
+    enabled: true
+    severity: GRAVE
+    reputation_penalty: 10
+  ko_assault:
+    enabled: true
+    severity: MODERATE
+    reputation_penalty: 5
+  chest_theft:
+    enabled: false
+    severity: MINOR
+    reputation_penalty: 3
+  block_grief:
+    enabled: false
+    severity: MINOR
+    reputation_penalty: 3
+  arson:
+    enabled: true
+    severity: GRAVE
+    reputation_penalty: 8
+  assault:
+    enabled: true
+    severity: MINOR
+    reputation_penalty: 1
+    min_damage: 6.0
+    cooldown_seconds: 30

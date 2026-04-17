@@ -1,0 +1,25 @@
+witness:
+  detection_radius: 20
+  require_line_of_sight: true
+  reveal_witnesses: false
+  crime_expiration_days: 30
+  min_witnesses: 1
+  public_zone_signs: true
+  alert_radius: 50
+  notify_record_lookup: false
+
+integration:
+  reanimatemc:
+    enabled: true
+    ko_as_crime: true
+    execution_aggravation: true
+    bravery_report: true
+  bountyboard:
+    enabled: false
+    auto_bounty_on_grave: false
+    auto_bounty_reward_item: GOLD_INGOT
+    auto_bounty_reward_amount: 5
+  reputation:
+    enabled: false
+  tribunal:
+    enabled: false

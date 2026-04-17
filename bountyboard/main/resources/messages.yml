@@ -1,0 +1,70 @@
+prefix: '&6[BountyBoard]&r '
+no-permission: '&cVous n''avez pas la permission.'
+player-only: '&cCette commande est reservee aux joueurs.'
+unknown-command: '&cCommande inconnue. Utilisez &e/bb&c.'
+reload: '&aConfiguration et messages recharges.'
+debug:
+  header: '&eDiagnostics envoyes dans la console.'
+  line: '&7Bounties: &f{bounties}&7, actifs: &f{active}&7, courriers: &f{mailboxes}&7.'
+help:
+  - '&6BountyBoard'
+  - '&e/bb place <cible> &7- Prepare une prime avec l''item en main.'
+  - '&e/bb list &7- Liste les primes actives.'
+  - '&e/bb info <cible> &7- Detaille une prime.'
+  - '&e/bb cancel <cible> [--force] &7- Annule une prime.'
+  - '&e/bb arrest <cible> &7- Genere un token d''arrestation.'
+  - '&e/bb reload &7- Recharge la configuration.'
+place:
+  usage: '&cUtilisation: /bb place <cible>. Tenez la recompense en main.'
+  need-reward: '&cTenez en main les items qui serviront de recompense.'
+  min-reward: '&cLa recompense doit contenir au moins {minimum} item(s).'
+  self: '&cVous ne pouvez pas placer une prime sur vous-meme.'
+  immune: '&cCe joueur est protege contre les primes.'
+  limit: '&cVous avez deja atteint la limite de {limit} primes actives.'
+  prompt: '&ePrime sur &f{target}&e avec &f{reward}&e. Tapez &aCONFIRMER&e pour valider ou &cANNULER&e.'
+  cancelled: '&7Creation de prime annulee.'
+  created: '&aPrime preparee sur &f{target}&a. Placez le panneau recu dans le monde.'
+  contributed: '&aVotre contribution a ete ajoutee a la prime de &f{target}&a.'
+  no-target: '&cImpossible de trouver ce joueur.'
+board:
+  item-name: '&6Avis de recherche'
+  item-lore:
+    - '&7Cible: &f{target}'
+    - '&7Prime: &f{reward}'
+    - '&8Placez ce panneau dans le monde.'
+  invalid: '&cCe panneau de prime n''est plus valide.'
+  placed: '&aAvis de recherche place pour &f{target}&a.'
+  info: '&6Prime sur &f{target}&6: &e{reward}&6, statut &f{status}&6.'
+token:
+  name: '&cToken de Preuve'
+  arrest-name: '&aToken d''Arrestation'
+  lore:
+    - '&7Cible: &f{target}'
+    - '&7Chasseur: &f{hunter}'
+    - '&8Bounty: {bounty}'
+  given: '&aVous avez obtenu un token de preuve pour &f{target}&a.'
+  invalid: '&cCe token ne correspond pas a cette prime.'
+claim:
+  success: '&aPrime reclamee. Recompense obtenue: &f{reward}&a.'
+  announce: '&6{hunter} &ea reclame la prime sur &c{target}&e pour &f{reward}&e.'
+  no-bounty: '&cAucune prime active ne correspond a ce panneau.'
+list:
+  empty: '&7Aucune prime active.'
+  line: '&e- &f{target}&7: &f{reward}&7, postee par &f{poster}&7.'
+info:
+  missing: '&cAucune prime active pour cette cible.'
+  line: '&6{target}&7: &f{reward}&7, statut &f{status}&7, expire le &f{expires}&7.'
+cancel:
+  missing: '&cAucune prime active pour cette cible.'
+  not-owner: '&cVous ne pouvez annuler que vos propres contributions.'
+  own: '&aVotre contribution a ete annulee et remboursee.'
+  force: '&aPrime annulee par administration.'
+arrest:
+  unavailable: '&cL''integration ReanimateMC n''est pas active.'
+  usage: '&cUtilisation: /bb arrest <cible>.'
+  missing: '&cCette cible n''a pas de prime active.'
+  success: '&aToken d''arrestation genere pour &f{target}&a.'
+mailbox:
+  delivered: '&aDes recompenses expirees vous ont ete rendues: &f{reward}&a.'
+expired:
+  refund: '&7La prime sur &f{target}&7 a expire. Les recompenses seront retournees.'

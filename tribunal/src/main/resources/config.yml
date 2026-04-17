@@ -1,0 +1,54 @@
+tribunal:
+  convocation_delay_hours: 48
+  jury_size: 5
+  jury_min_reputation: -9
+  plea_duration_seconds: 180
+  deliberation_timeout_seconds: 300
+  judge_mandate_days: 14
+  judge_min_reputation: -9
+  allow_contumace: true
+  teleport_jury: false
+  restrict_chat_during_trial: true
+  max_appeals_per_month: 1
+  disable_without_witness: true
+
+sentences:
+  prison:
+    enabled: true
+    max_duration_minutes: 1440
+    cell_location: world,100,64,200
+  fine:
+    enabled: true
+    max_stacks: 10
+  zone_ban:
+    enabled: true
+    max_duration_hours: 168
+  reputation_penalty:
+    enabled: true
+    max_additional_penalty: 40
+  execution:
+    enabled: false
+    require_admin_confirm: true
+  community_service:
+    enabled: true
+
+integration:
+  witness:
+    enabled: true
+    report_expiry_check: true
+  bountyboard:
+    enabled: true
+    cancel_bounty_on_verdict: true
+    auto_bounty_on_contumace: true
+  reputation:
+    enabled: true
+    conviction_penalty: 20
+    acquittal_bonus: 10
+    pardon_bonus: 5
+    judge_clemency_penalty: 5
+  reanimatemc:
+    enabled: true
+    judicial_execution_via_ko: true
+    prison_ko_multiplier: 1.5
+  epitaph:
+    enabled: false

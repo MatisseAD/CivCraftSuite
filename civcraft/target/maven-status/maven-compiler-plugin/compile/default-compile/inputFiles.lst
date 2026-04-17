@@ -1,0 +1,17 @@
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/CivCraftPlugin.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/CivCraftAPI.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/DefaultCivCraftAPI.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/events/CivCraftModuleStatusChangeEvent.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/events/CivCraftSuiteReloadEvent.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/models/CivCraftModule.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/models/ModuleStatus.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/models/ReloadResult.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/models/SuiteHealth.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/api/models/SuiteSnapshot.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/commands/CivCraftCommand.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/listeners/PluginLifecycleListener.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/managers/HealthManager.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/managers/ModuleAdapter.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/managers/ModuleDefinition.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/managers/ModuleRegistry.java
+/home/mpi/civcraft/civcraft/src/main/java/fr/jachou/civcraft/utils/MessageUtil.java

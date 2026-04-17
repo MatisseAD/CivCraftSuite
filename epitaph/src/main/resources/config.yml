@@ -1,0 +1,47 @@
+epitaph:
+  chest_enabled: true
+  chest_locked: true
+  chest_expiry_hours: 48
+  xp_bottle_enabled: true
+  last_words_enabled: true
+  last_words_window_seconds: 60
+  proximity_alert_enabled: true
+  proximity_radius: 18
+  particles_enabled: true
+  particles_duration_seconds: 60
+  storage: yaml
+  safe_location_radius: 5
+
+degradation:
+  enabled: true
+  fresh_hours: 24
+  ancient_hours: 168
+  ruin_hours: 720
+  auto_delete: false
+  check_interval_minutes: 10
+
+cemetery:
+  enabled: false
+  auto_relocate: false
+  grave_spacing: 4
+  visit_radius: 3
+  location:
+    world: ''
+    x: 0.0
+    y: 64.0
+    z: 0.0
+    yaw: 0.0
+    pitch: 0.0
+
+integrations:
+  reanimatemc:
+    enabled: true
+    no_grave_on_ko: true
+  bountyboard:
+    enabled: true
+  witness:
+    enabled: true
+  reputation:
+    enabled: true
+  tribunal:
+    enabled: true

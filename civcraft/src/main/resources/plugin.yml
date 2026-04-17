@@ -1,0 +1,27 @@
+name: CivCraft
+version: ${project.version}
+main: fr.jachou.civcraft.CivCraftPlugin
+api-version: '1.19'
+author: Jachou
+description: Core orchestrator for CivCraft Suite modules.
+softdepend:
+  - BountyBoard
+  - Witness
+  - Reputation
+  - Tribunal
+  - Epitaph
+  - ReanimateMC
+commands:
+  civcraft:
+    description: Main CivCraft suite command.
+    aliases:
+      - civ
+      - cc
+    usage: /<command>
+permissions:
+  civcraft.use:
+    default: true
+    description: View CivCraft suite status.
+  civcraft.admin:
+    default: op
+    description: Run CivCraft suite diagnostics and reloads.

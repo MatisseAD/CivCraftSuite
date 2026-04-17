@@ -1,0 +1,39 @@
+name: BountyBoard
+version: 1.0.0
+main: fr.jachou.bountyboard.BountyBoardPlugin
+api-version: '1.19'
+author: Jachou
+description: Physical bounty boards for SMP, Hardcore and Roleplay servers.
+softdepend:
+  - ReanimateMC
+  - Witness
+  - Reputation
+  - Tribunal
+commands:
+  bountyboard:
+    description: Main BountyBoard command.
+    aliases:
+      - bb
+    usage: /<command>
+permissions:
+  bountyboard.use:
+    default: true
+    description: Use the base BountyBoard commands.
+  bountyboard.place:
+    default: op
+    description: Place bounties on players.
+  bountyboard.list:
+    default: true
+    description: View active bounties.
+  bountyboard.cancel.own:
+    default: true
+    description: Cancel your own bounty contributions.
+  bountyboard.arrest:
+    default: op
+    description: Arrest a KO player with an active bounty.
+  bountyboard.immune:
+    default: op
+    description: Prevent bounties from being placed on this player.
+  bountyboard.admin:
+    default: op
+    description: Access all BountyBoard administration commands.
